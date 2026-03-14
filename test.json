@@ -1,0 +1,22 @@
+[
+    {
+        "name":"Zaven",
+        "age":"18",
+        "gpa":"10"
+    },
+    {
+        "name":"Anna",
+        "age":"20",
+        "gpa":"9"
+    },
+    {
+        "name":"John",
+        "age":"19",
+        "gpa":"8"
+    },
+    {
+        "name":"Maria",
+        "age":"21",
+        "gpa":"9"
+    }
+]
