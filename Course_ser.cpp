@@ -17,8 +17,6 @@ class Course
         bool mandatory_;
 };
 
-
-
 std::string serialize(const std::vector<Course>& courses)
 {
     std::string str;
@@ -30,7 +28,7 @@ std::string serialize(const std::vector<Course>& courses)
         str.append("\n\t{\n");
         str.append("\t\t\"title\" : \"" + elem.title() + "\",\n");
         str.append("\t\t\"credits\" : \"" + std::to_string(elem.credits()) + "\",\n");
-        str.append("\t\t\"\"mandatory : \"" + std::to_string(elem.mandatory()) + "\"\n");
+        str.append("\t\t\"mandatory\" : \"" + std::to_string(elem.mandatory()) + "\"\n");
         str.append("\t},");
     }
     
@@ -39,6 +37,17 @@ std::string serialize(const std::vector<Course>& courses)
     str.append("\n]");
     return str;
 }
+
+class FileSaver
+{
+    public:
+        static void ToJson(const std::string& str)
+        {
+            std::ofstream file("Courses.json");
+            file << str;
+            file.close();
+        }
+};
 
 int main()
 {
@@ -49,6 +58,8 @@ int main()
     courses.emplace_back("Biology", 3, true);
 
     std::string json = serialize(courses);
+
+    FileSaver::ToJson(json);
 
     std::cout << json << std::endl;
 

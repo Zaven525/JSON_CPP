@@ -1,0 +1,17 @@
+[
+	{
+		"title" : "Math",
+		"credits" : "5",
+		"mandatory" : "1"
+	},
+	{
+		"title" : "Physics",
+		"credits" : "4",
+		"mandatory" : "0"
+	},
+	{
+		"title" : "Biology",
+		"credits" : "3",
+		"mandatory" : "1"
+	}
+]
